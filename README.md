@@ -102,9 +102,9 @@ h1 {
 
 
 ## HOMEPAGE:
-![alt text](<../Screenshot 2026-11-29 111608.png>)
-![alt text](<../Screenshot 2026-11-29 111630.png>)
 <img width="1646" height="557" alt="Screenshot 2026-11-29 111608" src="https://github.com/user-attachments/assets/a3067f09-457b-47d8-af1e-26384ca136eb" />
+<img width="1633" height="577" alt="Screenshot 2026-11-29 111630" src="https://github.com/user-attachments/assets/01b10e65-dcd5-43ab-b2c3-1335506abf7f" />
+
 
 
 ## RESULT:
